@@ -1,0 +1,712 @@
+/* General Styling */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Aturan untuk mengontrol halaman */
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* --- Welcome Page Styles --- */
+.welcome-page {
+    background-color: #F8E7E9;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.welcome-container {
+    display: flex;
+    background-color: #FEE7ED;
+    border-radius: 20px;
+    padding: 40px 60px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    width: 100%;
+    align-items: center;
+    gap: 40px;
+}
+
+.welcome-content {
+    flex: 1;
+}
+
+.welcome-content h1 {
+    font-size: 3.5rem;
+    color: #4A4A4A;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.welcome-content p {
+    font-size: 1.1rem;
+    color: #6B6B6B;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.join-btn {
+    background-color: #E25C74;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 15px rgba(226, 92, 116, 0.3);
+}
+
+.join-btn:hover {
+    background-color: #D34C62;
+    transform: translateY(-2px);
+}
+
+.welcome-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* --- Main App Container Styles --- */
+#main-app {
+    min-height: 100vh;
+    display: flex;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #F4F7F9;
+}
+
+/* PERBAIKAN: Konsistensi dan efek timbul pada Sidebar */
+.sidebar {
+    width: 280px; /* Lebar tetap konsisten */
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Efek timbul */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    transition: width 0.3s ease, box-shadow 0.3s ease; /* Transisi untuk perubahan ukuran atau shadow */
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.create-account-card {
+    background-color: #FFEEF4;
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin: 20px auto;
+    width: calc(100% - 50px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.create-account-card span {
+    font-weight: 600;
+    color: #E25C74;
+}
+
+.add-btn {
+    background-color: #E25C74;
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #D34C62;
+}
+
+.sidebar-nav {
+    width: 100%;
+    margin-top: 30px;
+    flex-grow: 1;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    border-radius: 0 30px 30px 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar-nav li a:hover,
+.sidebar-nav li a.active {
+    background-color: #F0F2F5;
+    color: #E25C74;
+}
+
+.sidebar-nav li a.active i {
+    color: #E25C74;
+}
+
+.sidebar-nav i {
+    font-size: 1.1rem;
+    color: #888;
+}
+
+.upgrade-card {
+    background-color: #FFF2F4;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin: 30px auto;
+    width: calc(100% - 50px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.upgrade-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #E25C74;
+}
+
+.upgrade-info p {
+    margin: 0 0 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.upgrade-btn {
+    background-color: #E25C74;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.upgrade-btn:hover {
+    background-color: #D34C62;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.main-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.user-profile-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.user-profile-menu .username {
+    font-weight: 600;
+    color: #333;
+}
+
+.user-profile-menu i {
+    color: #888;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+/* --- Content Sections --- */
+.content-section {
+    display: none;
+    width: 100%;
+}
+
+.content-section.active {
+    display: block;
+}
+
+/* --- Banners & Cards --- */
+.welcome-banner-dashboard {
+    background-color: #FEE7ED;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.welcome-text-dashboard h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #4A4A4A;
+}
+
+.welcome-text-dashboard p {
+    margin: 5px 0 0;
+    color: #6B6B6B;
+    font-size: 1rem;
+}
+
+/* Ukuran gambar di dashboard dikecilkan */
+.banner-avatar-dashboard {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Aturan dasar untuk semua kartu */
+.card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card.selected {
+    border-color: #E25C74;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+/* Gaya khusus untuk kartu di Dashboard */
+#dashboard-content .card {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    text-align: left;
+    gap: 20px;
+}
+
+#dashboard-content .card .card-image-wrapper {
+    width: 150px;
+    height: 100px;
+    margin-right: 0;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+#dashboard-content .card .card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+#dashboard-content .card .card-content {
+    flex: 1;
+}
+
+/* Gaya khusus untuk kartu di Choose Work */
+#choose-work-content .card {
+    flex-direction: column;
+    text-align: center;
+    width: calc(50% - 13px);
+}
+
+#choose-work-content .card .card-image-wrapper {
+    margin: 0 auto 15px auto;
+    width: 100%;
+    height: 100px;
+}
+
+#choose-work-content .card .card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.click-indicator {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 28px;
+    height: 28px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.card.selected .click-indicator {
+    background-color: #E25C74;
+    border-color: #E25C74;
+}
+
+.card.selected .click-indicator i {
+    color: white;
+}
+
+/* Pelatihan & Skill specific styles */
+.hero-section, .product-card, .bakery-detail {
+    animation: fadeInPop 0.6s ease-out forwards;
+}
+
+@keyframes fadeInPop {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+        box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+}
+
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    background-color: #F8F8E7;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+}
+
+.hero-section::before,
+.hero-section::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    z-index: 0;
+    animation: bubbleMove 15s infinite ease-in-out;
+}
+
+.hero-section::before {
+    width: 100px;
+    height: 100px;
+    top: 20%;
+    left: 10%;
+    opacity: 0.3;
+    animation-delay: 2s;
+}
+
+.hero-section::after {
+    width: 150px;
+    height: 150px;
+    bottom: 15%;
+    right: 5%;
+    opacity: 0.2;
+    animation-delay: 4s;
+}
+
+@keyframes bubbleMove {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.1); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+.hero-text, .hero-image {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #6B6B6B;
+}
+
+.hero-image {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+.product-design-section {
+    margin-bottom: 40px;
+}
+
+.product-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-card.selected i {
+    color: #E25C74;
+    font-size: 1.5rem;
+}
+
+.product-info strong {
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.bakery-design-section {
+    margin-bottom: 40px;
+}
+
+.bakery-detail {
+    display: flex;
+    gap: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    align-items: flex-start;
+}
+
+.bakery-image {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.bakery-description {
+    flex: 1;
+}
+
+.bakery-description h3 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.bakery-description p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    /* PERBAIKAN: Sidebar responsif untuk ukuran lebih kecil */
+    .sidebar {
+        width: 100%; /* Lebar penuh pada layar kecil */
+        padding: 20px 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Shadow lebih kecil */
+        flex-direction: row; /* Elemen di sidebar berjejer horizontal */
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .sidebar-header, .create-account-card, .upgrade-card {
+        width: auto;
+        margin: 10px;
+    }
+    .sidebar-nav {
+        order: 4;
+        width: 100%;
+    }
+    .sidebar-nav ul {
+        display: flex;
+        justify-content: space-around;
+        padding: 0 10px;
+    }
+    .sidebar-nav li a {
+        border-radius: 10px;
+        padding: 10px 15px;
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+    .sidebar-nav li a span {
+        font-size: 0.8rem;
+    }
+    .main-content {
+        padding: 20px;
+    }
+    .welcome-banner-dashboard {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    .welcome-text-dashboard {
+        margin-bottom: 20px;
+    }
+    .banner-avatar-dashboard {
+        max-width: 100px;
+    }
+    .cards-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .card {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+    .job-card {
+        padding: 25px;
+    }
+    .card-image-wrapper {
+        margin: 0 auto 15px auto;
+        width: 100px;
+        height: 80px;
+    }
+    .click-indicator {
+        top: 15px;
+        right: 15px;
+    }
+    .welcome-container {
+        flex-direction: column;
+        padding: 30px;
+    }
+    .welcome-content h1 {
+        font-size: 2.5rem;
+    }
+    .welcome-image img {
+        width: 100%;
+        max-width: 250px;
+    }
+    .product-cards, .bakery-detail {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .bakery-image {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-content h1 {
+        font-size: 2rem;
+    }
+    .welcome-content p {
+        font-size: 0.9rem;
+    }
+    .join-btn {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    .welcome-banner-dashboard {
+        flex-direction: column;
+        text-align: center;
+    }
+    .welcome-text-dashboard {
+        margin-bottom: 15px;
+    }
+    .banner-avatar-dashboard {
+        width: 80px;
+    }
+    .sidebar-nav li a {
+        font-size: 0.75rem;
+    }
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kita</title>
+    <link rel="stylesheet" href="contoh.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div id="welcome-page" class="page active">
+        <div class="welcome-content-wrapper">
+            <div class="welcome-container">
+                <div class="welcome-content">
+                    <h1>Selamat Datang<br>di Website Kita</h1>
+                    <p>masih bingung mau bekerja apa?<br>yuk pantau Website kita</p>
+                    <button class="join-btn">Join</button>
+                </div>
+                <div class="welcome-image">
+                    <img src="images/logo.png" alt="Woman working on laptop">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-app" class="page">
+        <div class="dashboard-container">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </div>
+                <div class="create-account-card">
+                    <span>Create new account</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li><a href="#" class="nav-link" data-target="dashboard"><i class="fas fa-home"></i>Dashboard</a></li>
+                        <li><a href="#" class="nav-link" data-target="choose-work"><i class="fas fa-tasks"></i>Choose work</a></li>
+                        <li><a href="#" class="nav-link" data-target="pelatihan-skill"><i class="fas fa-cogs"></i>Pelatihan & Skill</a></li>
+                        <li><a href="#" class="nav-link" data-target="hasil-tes"><i class="fas fa-file-alt"></i>Hasil Tes</a></li>
+                        <li><a href="#" class="nav-link" data-target="setting"><i class="fas fa-cog"></i>Setting</a></li>
+                    </ul>
+                </nav>
+                <div class="upgrade-card">
+                    <img src="images/logo.png" alt="Maradina Raya" class="upgrade-image">
+                    <div class="upgrade-info">
+                        <p>Upgrade to PRO</p>
+                        <button class="upgrade-btn">Upgrade</button>
+                    </div>
+                </div>
+            </aside>
+            
+            <main class="main-content">
+                <header class="main-header">
+                    <div class="user-profile-menu">
+                        <span class="username">Maradina Raya</span>
+                        <i class="fas fa-user-circle"></i>
+                        <i class="fas fa-ellipsis-v"></i>
+                    </div>
+                </header>
+                
+                <div id="dashboard-content" class="content-section active">
+                    <section class="welcome-banner-dashboard">
+                        <div class="welcome-text-dashboard">
+                            <h1>Hi, Maradina!</h1>
+                            <p>ready to choose your job skills?</p>
+                        </div>
+                        <img src="images/logo.png" alt="Avatar" class="banner-avatar-dashboard">
+                    </section>
+                    <h2 class="section-title">Choose as your admirer!</h2>
+                    <div class="cards-container dashboard-cards-container">
+                        <div class="card job-card" data-card-id="1">
+                            <div class="card-image-wrapper">
+                                <img src="images/foto1.jpg" alt="Freelancer">
+                            </div>
+                            <div class="card-content">
+                                <h3>Freelancer</h3>
+                                <p>Menawarkan jasa menulis, desain, atau edit video di platform seperti Fiverr, Upwork, Sribulancer.</p>
+                                <p>Gaji: Rp500.000 – Rp5.000.000/bulan</p>
+                            </div>
+                            <div class="click-indicator"></div>
+                        </div>
+                        <div class="card job-card" data-card-id="2">
+                            <div class="card-image-wrapper">
+                                <img src="images/foto2.jpg" alt="Content Creator">
+                            </div>
+                            <div class="card-content">
+                                <h3>Content Creator</h3>
+                                <p>Buat konten di TikTok, Instagram, atau YouTube. Hanya butuh HP. Penghasilan dari adsense atau endorse.</p>
+                                <p>Gaji: Rp0 (awal) → Rp1.000.000 – Rp10.000.000/bulan</p>
+                            </div>
+                            <div class="click-indicator"></div>
+                        </div>
+                        <div class="card job-card" data-card-id="3">
+                            <div class="card-image-wrapper">
+                                <img src="images/foto3.jpg" alt="Jualan Online">
+                            </div>
+                            <div class="card-content">
+                                <h3>Jualan Online</h3>
+                                <p>Tidak perlu stok barang, cukup promosikan produk supplier, kalau ada yang beli baru order.</p>
+                                <p>Pemula: Rp500.000 – Rp1.000.000/bulan</p>
+                            </div>
+                            <div class="click-indicator"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="choose-work-content" class="content-section">
+                    <section class="welcome-banner-dashboard">
+                        <div class="welcome-text-dashboard">
+                            <h1>Choose your work</h1>
+                            <p>ready to choose your job skills?</p>
+                        </div>
+                        <img src="images/logo.png" alt="Avatar" class="banner-avatar-dashboard">
+                    </section>
+                    <h2 class="section-title" id="choose-work-title"></h2>
+                    <div class="cards-container" id="choose-work-cards-container">
+                        </div>
+                </div>
+
+                <div id="pelatihan-skill-content" class="content-section">
+                    <section class="hero-section">
+                        <div class="hero-text">
+                            <h1>Pelatihan & Skill</h1>
+                            <p>Ready to train your skills?</p>
+                        </div>
+                        <img src="https://via.placeholder.com/200x200" alt="Hero Image" class="hero-image">
+                    </section>
+                    <section class="product-design-section">
+                        <h2>You choose the product design</h2>
+                        <div class="product-cards">
+                            <div class="product-card selected">
+                                <i class="fas fa-check-circle"></i>
+                                <div class="product-info">
+                                    <strong>Produk: bentuk produk, ergonomi, dan kemudahan pakai.</strong>
+                                </div>
+                            </div>
+                            <div class="product-card selected">
+                                <i class="fas fa-check-circle"></i>
+                                <div class="product-info">
+                                    <strong>Example desain bagian menu Bakery</strong>
+                                    <p>Produk: bentukbagian menu Bakery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bakery-design-section">
+                        <h2>Example Desain Produk Bakery</h2>
+                        <div class="bakery-detail">
+                            <img src="https://via.placeholder.com/400x300" alt="Bakery Design" class="bakery-image">
+                            <div class="bakery-description">
+                                <h3>Desain Bagian Menu</h3>
+                                <p>Menu bakery adalah daftar pilihan roti, kue, atau pastry yang ditawarkan oleh toko roti. Biasanya dibagi berdasarkan jenis atau kategori agar pembeli lebih mudah memilih.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div id="hasil-tes-content" class="content-section">
+                    <h2>Hasil Tes</h2>
+                    <p>Konten halaman Hasil Tes akan ditampilkan di sini.</p>
+                </div>
+
+                <div id="setting-content" class="content-section">
+                    <h2>Setting</h2>
+                    <p>Konten halaman Setting akan ditampilkan di sini.</p>
+                </div>
+                
+            </main>
+        </div>
+    </div>
+
+    <script src="contoh.js"></script>
+</body>
+</html>
